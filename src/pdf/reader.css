@@ -1,0 +1,434 @@
+.jp-root {
+  --jp-paper: var(--surface, #fff);
+  --jp-ink: var(--ink, #294638);
+  --jp-muted: var(--muted, #647268);
+  --jp-line: var(--line, #d7e0d7);
+  --jp-tint: var(--soft, #eaf1e9);
+  color: var(--jp-ink);
+  min-width: 0;
+}
+.jp-root .jp-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.3rem 0;
+}
+.jp-heading h1 {
+  font-size: clamp(1.85rem, 4vw, 2.8rem);
+  line-height: 1.15;
+  margin: 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+.jp-overline {
+  color: var(--jp-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.jp-root .jp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.9rem;
+  color: var(--jp-muted);
+  text-decoration: none;
+  min-height: 40px;
+}
+.jp-root button,
+.jp-root select,
+.jp-root input {
+  font: inherit;
+}
+.jp-root button,
+.jp-root .jp-actions > a,
+.jp-root select {
+  border: 1px solid var(--jp-line);
+  border-radius: 10px;
+  color: var(--jp-ink);
+  background: var(--jp-paper);
+  cursor: pointer;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  padding: 0.55rem 0.8rem;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+}
+.jp-root button:hover,
+.jp-root .jp-actions > a:hover {
+  background: var(--jp-tint);
+}
+.jp-root button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.jp-root .jp-primary {
+  background: #365b49;
+  color: white;
+  border-color: #365b49;
+}
+.jp-root .jp-primary:hover {
+  background: #2d493b;
+}
+.jp-actions,
+.jp-slots,
+.jp-split-options,
+.jp-form,
+.jp-controls,
+.jp-find {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+.jp-slots {
+  display: inline-flex;
+  gap: 0.15rem;
+  background: var(--jp-tint);
+  border: 1px solid var(--jp-line);
+  border-radius: 13px;
+  padding: 3px;
+  margin-bottom: 1rem;
+}
+.jp-slots a {
+  color: var(--jp-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  min-height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.8rem;
+}
+.jp-slots a[aria-current] {
+  font-weight: 650;
+  background: var(--jp-paper);
+  color: var(--jp-ink);
+  box-shadow: 0 1px 4px #193c2817;
+}
+.jp-split-options {
+  gap: 1rem;
+  margin: 0.1rem 0 1rem;
+  font-size: 0.85rem;
+}
+.jp-split-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.jp-split-options input[type='range'] {
+  max-width: 7rem;
+}
+.jp-panels {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.7rem;
+}
+.jp-panel,
+.jp-library details {
+  border-radius: 18px;
+  background: var(--jp-paper);
+  border: 1px solid var(--jp-line);
+  overflow: hidden;
+  min-width: 0;
+}
+.jp-description {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.jp-description h3,
+.jp-description p {
+  margin: 0.15rem 0;
+  overflow-wrap: anywhere;
+}
+.jp-description small,
+.jp-description p,
+.jp-manager small,
+.jp-empty-intro p {
+  font-size: 0.85rem;
+  color: var(--jp-muted);
+}
+.jp-description small {
+  font-weight: 650;
+}
+.jp-manager {
+  padding: clamp(1rem, 4vw, 2.6rem) 1rem;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+}
+.jp-manager .jp-actions {
+  justify-content: center;
+}
+.jp-empty-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 0.85rem;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  color: var(--forest, #365b49);
+  background: var(--jp-tint);
+}
+.jp-empty-intro h3 {
+  font-size: 1.22rem;
+  line-height: 1.35;
+  margin: 0.2rem;
+}
+.jp-empty-intro p {
+  margin: 0.35rem 0 0.2rem;
+}
+.jp-managed {
+  border-top: 1px solid var(--jp-line);
+  padding: 1rem;
+}
+.jp-form {
+  align-items: end;
+  justify-content: center;
+  width: 100%;
+}
+.jp-form label {
+  font-size: 0.86rem;
+  display: grid;
+  gap: 0.3rem;
+  text-align: left;
+  width: min(310px, 100%);
+}
+.jp-root input:not([type='checkbox'], [type='range'], [type='file']) {
+  box-sizing: border-box;
+  border: 1px solid var(--jp-line);
+  border-radius: 8px;
+  min-height: 40px;
+  color: var(--jp-ink);
+  background: var(--jp-paper);
+  padding: 0.45rem 0.65rem;
+}
+.jp-error,
+.jp-notice,
+.jp-confirm {
+  padding: 0.8rem;
+  color: var(--jp-ink);
+  border: 1px solid var(--jp-line);
+  background: var(--jp-tint);
+  border-radius: 10px;
+  line-height: 1.5;
+  font-size: 0.9rem;
+}
+.jp-error {
+  border-color: #b06d57;
+}
+.jp-confirm {
+  max-width: 620px;
+  text-align: left;
+}
+.jp-confirm h3,
+.jp-confirm p {
+  margin: 0.3rem 0 0.7rem;
+}
+.jp-notice button {
+  margin: 0.25rem;
+}
+.jp-controls,
+.jp-find,
+.jp-index {
+  padding: 0.5rem 0.65rem;
+  border-block-start: 1px solid var(--jp-line);
+  gap: 0.3rem;
+}
+.jp-controls button,
+.jp-find button {
+  min-width: 38px;
+  min-height: 38px;
+  padding: 0.35rem;
+}
+.jp-controls svg,
+.jp-find svg {
+  width: 17px;
+  height: 17px;
+}
+.jp-controls button[aria-pressed='true'] {
+  background: var(--jp-tint);
+}
+.jp-page {
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+  font-size: 0.85rem;
+}
+.jp-page input {
+  width: 3.25rem;
+  appearance: textfield;
+  text-align: center;
+}
+.jp-page input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.jp-find input {
+  min-width: 120px;
+  flex: 1;
+}
+.jp-find span,
+.jp-index {
+  font-size: 0.84rem;
+}
+.jp-index {
+  max-height: 190px;
+  overflow-y: auto;
+  display: grid;
+}
+.jp-index button {
+  border: 0;
+  justify-content: flex-start;
+  white-space: pre-wrap;
+  text-align: left;
+}
+.jp-reader-view .jp-notice {
+  margin: 0.65rem;
+}
+.jp-scroll-box {
+  position: relative;
+  height: clamp(360px, 66vh, 900px);
+  width: 100%;
+  background: #e0e4df;
+}
+.jp-scroll {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y;
+  direction: ltr;
+}
+.jp-scroll .pdfViewer {
+  --page-margin: 6px auto 8px;
+  --page-border: none;
+  padding-top: 4px;
+}
+.jp-scroll .pdfViewer .page {
+  margin: 0 auto 8px;
+}
+.jp-scroll .pdfViewer .textLayer span,
+.jp-scroll .pdfViewer .annotationLayer section {
+  line-height: 1;
+}
+.jp-scroll .pdfViewer .annotationLayer a {
+  color: transparent;
+  background: transparent;
+}
+.jp-external {
+  font-size: 0.85rem;
+  color: var(--jp-muted);
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.8rem;
+  min-height: 38px;
+}
+.jp-root.jp-full {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: var(--jp-paper);
+  padding: max(0.6rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+    max(1rem, env(safe-area-inset-bottom));
+  overflow: auto;
+}
+.jp-full .jp-heading {
+  margin: 0.35rem 0 0.65rem;
+}
+.jp-full .jp-scroll-box {
+  height: clamp(320px, calc(100dvh - 290px), 1200px);
+}
+.jp-library details {
+  margin: 0.65rem 0;
+  padding: 0 1rem;
+}
+.jp-library summary {
+  padding: 1rem 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+.jp-library section {
+  padding: 0.75rem 0 1rem;
+  border-top: 1px solid var(--jp-line);
+}
+.jp-library section h3 {
+  margin: 0 0 0.55rem;
+}
+.jp-library a {
+  text-decoration: none;
+}
+.jp-hide {
+  display: none;
+}
+.jp-sr {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+@media (max-width: 580px) {
+  .jp-root .jp-heading {
+    align-items: flex-start;
+  }
+  .jp-root .jp-heading h1 {
+    font-size: 1.65rem;
+  }
+  .jp-overline {
+    font-size: 0.73rem;
+  }
+  .jp-slots {
+    display: flex;
+  }
+  .jp-slots a {
+    flex: 1;
+    padding: 0.25rem;
+    font-size: 0.84rem;
+  }
+  .jp-scroll-box {
+    height: 57vh;
+  }
+  .jp-controls {
+    gap: 0.2rem;
+    padding: 0.4rem;
+  }
+  .jp-controls button {
+    min-width: 35px;
+  }
+  .jp-root .jp-controls select {
+    padding: 0.4rem;
+    min-height: 38px;
+  }
+  .jp-controls .jp-page input {
+    padding: 0.2rem;
+    min-height: 36px;
+  }
+  .jp-full .jp-heading h1 {
+    font-size: 1.4rem;
+  }
+}
+.jp-remap {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.75rem 0;
+}
+.jp-remap-input {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 0 0.8rem;
+}
+.jp-remap-input small {
+  font-weight: 400;
+}

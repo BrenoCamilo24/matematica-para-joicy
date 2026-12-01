@@ -1,0 +1,374 @@
+.journey-atlas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(185px, 25%);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--surface);
+  min-width: 0;
+}
+.journey-frame {
+  display: flex;
+  align-items: center;
+  background: #a7b796;
+  min-width: 0;
+}
+.trail-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+}
+.trail-map.portrait {
+  display: none;
+}
+.trail-pin {
+  cursor: pointer;
+  outline: none;
+}
+.trail-pin:hover .pin-body,
+.trail-pin:focus-visible .pin-body {
+  stroke: #294b39;
+  stroke-width: 3.5;
+}
+.trail-pin:focus-visible {
+  filter: drop-shadow(0 0 3px #fff);
+}
+.journey-detail {
+  padding: clamp(1rem, 2vw, 1.5rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+.trail-date,
+.trail-state,
+.trail-topic-list > div {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.trail-date,
+.trail-state,
+.journey-detail small,
+.trail-tally,
+.journey-chart-label,
+.journey-lower small,
+.journey-review p,
+.journey-report > p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.journey-detail h2 {
+  margin: 0.4rem 0 0;
+  font-size: 1.8rem;
+  letter-spacing: -0.055em;
+}
+.trail-state {
+  margin: 0.25rem 0 0.9rem;
+}
+.trail-topic-list {
+  display: grid;
+  gap: 0.45rem;
+  border-top: 1px solid var(--line);
+  padding: 0.8rem 0;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+.trail-topic-list svg {
+  flex: none;
+  color: var(--forest);
+}
+.trail-tally {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.2rem 0 0.45rem;
+  font-size: 0.77rem;
+}
+.journey-detail small {
+  margin: 0.55rem 0 0.9rem;
+}
+.journey-indicators,
+.journey-lower,
+.journey-review,
+.report-panel {
+  margin-top: 1rem;
+}
+.journey-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem 1.2rem;
+}
+.journey-metrics > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  border-left: 2px solid var(--line);
+  padding-left: 0.7rem;
+  justify-content: flex-end;
+}
+.journey-metrics strong {
+  font-size: 1.45rem;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+.journey-metrics strong.no-data {
+  font-size: 0.96rem;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+.journey-metrics span {
+  font-size: 0.81rem;
+  color: var(--muted);
+}
+.journey-lower {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 1rem;
+}
+.journey-chart-label {
+  margin: 0.5rem 0;
+}
+.journey-chart-label b {
+  font-size: 1.13rem;
+  color: var(--ink);
+}
+.journey-bars {
+  display: flex;
+  align-items: end;
+  gap: 0.25rem;
+  overflow: auto;
+  padding: 0.3rem 0 0.5rem;
+}
+.journey-bars button {
+  flex: 1 0 20px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.75rem;
+  padding: 0.22rem;
+  text-align: center;
+  cursor: pointer;
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+}
+.journey-bars button:focus-visible,
+.journey-bars button[aria-pressed='true'] {
+  outline: 1px solid var(--sage);
+  outline-offset: -1px;
+  border-radius: 5px;
+  color: var(--ink);
+}
+.bar-bed {
+  height: 76px;
+  width: 65%;
+  max-width: 28px;
+  min-width: 8px;
+  background: var(--soft);
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.bar-bed i {
+  display: block;
+  width: 100%;
+  background: var(--forest);
+}
+.achievement-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.achievement-list li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.4rem 0;
+  font-size: 0.85rem;
+}
+.achievement-list svg {
+  color: var(--muted);
+}
+.achievement-list small {
+  margin-left: auto;
+  font-size: 0.77rem;
+}
+.achievement-list li.earned {
+  font-weight: 600;
+}
+.achievement-list li.earned svg {
+  color: var(--forest);
+}
+.achievement-list li.earned > svg:last-child {
+  margin-left: auto;
+}
+.journey-review {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.journey-review h2 {
+  margin-bottom: 0.45rem;
+}
+.journey-review p {
+  margin: 0;
+}
+.journey-difficult-list {
+  width: 100%;
+  display: grid;
+}
+.journey-difficult-list a {
+  border-top: 1px solid var(--line);
+  padding: 0.7rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  text-decoration: none;
+  color: var(--forest);
+  font-weight: 650;
+  font-size: 0.9rem;
+}
+.journey-difficult-list span {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 450;
+}
+.report-panel {
+  position: relative;
+  scroll-margin-top: 1rem;
+}
+.report-close {
+  position: absolute;
+  right: 0.7rem;
+  top: 0.7rem;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.55rem;
+}
+.journey-report h2 {
+  padding-right: 1.5rem;
+}
+.journey-report dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.journey-report dl > div {
+  border-top: 1px solid var(--line);
+  padding: 0.5rem 0;
+}
+.journey-report dt {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.journey-report dd {
+  margin: 0.24rem 0;
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+.journey-report h3 {
+  font-size: 1rem;
+}
+.journey-report ul {
+  padding-left: 1.2rem;
+}
+@media (max-width: 980px) {
+  .journey-atlas {
+    grid-template-columns: 1fr;
+  }
+  .journey-detail {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.22rem 1rem;
+    align-items: center;
+  }
+  .journey-detail h2,
+  .journey-detail .trail-state,
+  .journey-detail .trail-topic-list,
+  .journey-detail .trail-date {
+    grid-column: 1;
+  }
+  .journey-detail .trail-topic-list {
+    border: 0;
+    padding: 0.35rem 0;
+  }
+  .journey-detail .trail-state {
+    margin: 0;
+  }
+  .journey-detail .trail-tally {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 140px;
+  }
+  .journey-detail progress {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .journey-detail small {
+    grid-column: 2;
+    grid-row: 3;
+    margin: 0;
+  }
+  .journey-detail .jf-primary {
+    grid-column: 2;
+    grid-row: 4;
+  }
+  .trail-map.wide {
+    min-height: auto;
+  }
+}
+@media (max-width: 650px) {
+  .journey-lower {
+    grid-template-columns: 1fr;
+  }
+  .journey-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .journey-report dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .journey-detail {
+    grid-template-columns: minmax(0, 1fr) minmax(100px, 0.8fr);
+  }
+  .journey-detail .trail-tally {
+    min-width: 0;
+  }
+  .journey-detail .jf-primary {
+    font-size: 0.8rem;
+    padding: 0.55rem;
+  }
+  .journey-page .jf-heading .jf-button {
+    padding: 0.5rem 0.65rem;
+  }
+  .trail-map.wide {
+    display: none;
+  }
+  .trail-map.portrait {
+    display: block;
+    height: auto;
+    max-height: 720px;
+  }
+}
+@media print {
+  .report-panel button,
+  .journey-page .jf-heading,
+  .journey-atlas,
+  .journey-lower,
+  .journey-indicators,
+  .journey-review {
+    display: none !important;
+  }
+  .report-panel {
+    border: 0;
+  }
+  .journey-report dl {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

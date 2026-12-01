@@ -1,0 +1,167 @@
+.backup-page {
+  max-width: 920px;
+  margin: auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  color: var(--ink);
+}
+.backup-page header p,
+.backup-card p,
+.backup-card small,
+.backup-file small {
+  color: var(--muted);
+}
+.backup-titleicon,
+.backup-card h2 svg {
+  color: var(--forest);
+}
+.backup-page h1 {
+  margin: 0.4rem 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.12;
+}
+.backup-card {
+  margin: 1rem 0;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow-wrap: anywhere;
+}
+.backup-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 1.25rem;
+  margin: 0 0 1rem;
+}
+.backup-card h2 svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+.backup-card h3 {
+  font-size: 1.1rem;
+}
+.backup-card p {
+  line-height: 1.55;
+  margin: 0.6rem 0 0.9rem;
+}
+.backup-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.94rem;
+}
+.backup-card input:not([type='checkbox']),
+.backup-card select {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 44px;
+  padding: 0.55rem 0.8rem;
+  max-width: 100%;
+  font: inherit;
+}
+.backup-card form,
+.backup-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.backup-card button {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.55rem 0.85rem;
+  color: var(--forest);
+  background: var(--soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font: inherit;
+  cursor: pointer;
+}
+.backup-card button.backup-primary {
+  background: var(--forest);
+  color: var(--surface);
+}
+.backup-card button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.backup-card fieldset,
+.backup-file,
+.backup-preview {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 1rem 0;
+  padding: 1rem;
+  min-width: 0;
+}
+.backup-card legend {
+  padding: 0 0.4rem;
+  font-weight: 600;
+}
+.backup-checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 0.4rem;
+}
+.backup-checks label,
+.backup-card .backup-check {
+  flex-direction: row;
+  align-items: center;
+  min-height: 38px;
+}
+.backup-card label input[type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--forest);
+  flex-shrink: 0;
+}
+.backup-card small {
+  display: block;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.backup-file,
+.backup-card li {
+  display: grid;
+  gap: 0.7rem;
+}
+.backup-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.backup-card li {
+  padding: 0.65rem 0;
+  gap: 0.2rem;
+  border-top: 1px solid var(--line);
+}
+.backup-preview dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+  background: var(--soft);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.backup-preview dt {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.backup-preview dd {
+  font-weight: 650;
+  margin: 0.2rem 0;
+  color: var(--ink);
+}
+.backup-feedback {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+}

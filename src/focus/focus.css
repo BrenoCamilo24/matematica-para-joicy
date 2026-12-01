@@ -1,0 +1,361 @@
+.jf-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 1.5rem;
+  color: var(--forest);
+}
+.jf-heading p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 0 0.3rem;
+}
+.jf-heading h1 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  color: var(--ink);
+}
+.focus-layout {
+  display: grid;
+  grid-template-columns: minmax(290px, 1.6fr) minmax(220px, 1fr);
+  gap: 1.15rem;
+}
+.focus-page,
+.journey-page {
+  width: 100%;
+  min-width: 0;
+}
+.focus-card,
+.jf-panel {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 20px;
+  padding: clamp(1rem, 2vw, 1.6rem);
+}
+.focus-card {
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 40%, var(--soft), transparent 75%), var(--surface);
+}
+.focus-modes {
+  display: inline-flex;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 3px;
+  background: var(--bg);
+}
+.focus-modes button,
+.focus-more button {
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.84rem;
+  padding: 0.65rem 0.7rem;
+  cursor: pointer;
+}
+.focus-modes button[aria-pressed='true'] {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 8px;
+  box-shadow: 0 1px 5px #18322718;
+  font-weight: 650;
+}
+.focus-modes button:disabled {
+  cursor: default;
+}
+.focus-dial {
+  max-width: 260px;
+  width: 85%;
+  aspect-ratio: 1;
+  position: relative;
+  margin: 1.6rem auto 0.6rem;
+  display: grid;
+  place-items: center;
+  color: var(--forest);
+}
+.focus-dial svg:first-child:not(.lucide) {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  transform: rotate(-90deg);
+  fill: none;
+  stroke-width: 5;
+}
+.dial-track {
+  stroke: var(--line);
+}
+.dial-value {
+  stroke: var(--forest);
+  stroke-linecap: round;
+}
+.focus-dial.is-rest .dial-value {
+  stroke: var(--clay);
+}
+.focus-dial > div {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 0.15rem;
+  align-items: center;
+}
+.focus-dial strong {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 520;
+  letter-spacing: -0.065em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.focus-dial span,
+.focus-caption,
+.focus-history > p,
+.focus-side small {
+  color: var(--muted);
+}
+.focus-caption {
+  margin: 0 0 1.2rem;
+  font-size: 0.9rem;
+}
+.focus-actions,
+.focus-more,
+.history-edit {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.jf-primary,
+.jf-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  min-height: 42px;
+  text-decoration: none;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  background: var(--surface);
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.jf-primary {
+  color: white;
+  background: #365b49;
+  border-color: #365b49;
+}
+.focus-more {
+  margin-top: 0.85rem;
+}
+.focus-more button {
+  padding: 0.4rem;
+  font-size: 0.82rem;
+}
+.focus-side {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+.jf-panel h2 {
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.14rem;
+  letter-spacing: -0.025em;
+}
+.jf-panel h2 svg {
+  color: var(--forest);
+}
+.focus-side label,
+.history-edit label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-weight: 550;
+}
+.focus-page select,
+.focus-page input,
+.journey-page select {
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  padding: 0.6rem 0.5rem;
+  color: var(--ink);
+  font: inherit;
+  min-width: 0;
+  min-height: 42px;
+}
+.focus-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin-top: 0.9rem;
+}
+.focus-goal {
+  display: block;
+  font-size: 1.55rem;
+  letter-spacing: -0.04em;
+  margin-bottom: 0.7rem;
+}
+.focus-goal small {
+  font-weight: 450;
+  font-size: 0.93rem;
+  letter-spacing: 0;
+}
+.focus-page progress,
+.journey-page progress {
+  width: 100%;
+  height: 0.42rem;
+  display: block;
+  border: 0;
+  appearance: none;
+  border-radius: 100px;
+  background: var(--line);
+  color: var(--forest);
+  overflow: hidden;
+}
+.focus-page progress::-webkit-progress-bar,
+.journey-page progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.focus-page progress::-webkit-progress-value,
+.journey-page progress::-webkit-progress-value {
+  background: var(--forest);
+  border-radius: 100px;
+}
+.focus-page progress::-moz-progress-bar,
+.journey-page progress::-moz-progress-bar {
+  background: var(--forest);
+  border-radius: 100px;
+}
+.focus-history {
+  margin-top: 1rem;
+}
+.focus-history > p {
+  margin: 0;
+}
+.history-entry {
+  padding: 0.7rem 0;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+.history-entry small,
+.history-entry strong {
+  display: block;
+}
+.history-entry small {
+  margin-top: 0.3rem;
+  color: var(--muted);
+}
+.history-edit label {
+  max-width: 10rem;
+}
+.jf-notice {
+  color: var(--ink);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  padding: 0.9rem;
+  border-radius: 10px;
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+.jf-notice .focus-actions {
+  margin-top: 0.5rem;
+}
+.focus-side dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+}
+.focus-side dt {
+  color: var(--muted);
+}
+.focus-side dd {
+  margin: 0;
+  text-align: right;
+}
+.focus-float {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  color: var(--ink);
+  background: var(--soft);
+  padding: 0.2rem;
+  border-bottom: 1px solid var(--line);
+}
+.focus-float button,
+.focus-float a {
+  font: inherit;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background: transparent;
+  border: 0;
+  padding: 0.45rem;
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+.focus-float b {
+  font-variant-numeric: tabular-nums;
+}
+.focus-float button {
+  min-width: 40px;
+  min-height: 36px;
+  cursor: pointer;
+}
+.focus-float span {
+  max-width: min(45vw, 30rem);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.focus-float.folded {
+  padding: 0;
+}
+@media (max-width: 760px) {
+  .focus-layout {
+    grid-template-columns: 1fr;
+  }
+  .focus-side {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  }
+  .focus-dial {
+    max-width: 210px;
+  }
+  .focus-card {
+    padding: 1.15rem 0.7rem;
+  }
+}
+@media (max-width: 390px) {
+  .focus-modes button {
+    padding: 0.55rem 0.4rem;
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+coverage/
+*.joicy
+*.joicybackup
+*.pdf
+*.log
+.DS_Store
+*.mathbackup
+*.zip
